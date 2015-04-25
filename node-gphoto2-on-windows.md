@@ -1,3 +1,5 @@
+installeer [node.js 0.10](http://nodejs.org/dist/v0.10.38/)
+
 # node-gphoto2
 [node-gphoto2](https://github.com/lwille/node-gphoto2) should already work on linux/mac
 
