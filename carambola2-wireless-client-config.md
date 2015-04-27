@@ -2,7 +2,7 @@
 connect mini-usb
 use putty -> serial -> COMxxx (see device manager), 115200
 
-###"openwrt config
+###openwrt config
 _/etc/config/network_
 ```
 config interface 'wifi'
@@ -25,3 +25,11 @@ config wifi-iface
 
 `reboot`
 `ifconfig`
+
+### install shit
+_/etc/opkg.conf_
+```src/gz arduino http://downloads.arduino.cc/openwrtyun/1/packages/```
+
+```
+opkg install gphoto2 node
+```
