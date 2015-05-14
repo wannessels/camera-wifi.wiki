@@ -5,3 +5,6 @@ https://github.com/kaffe/kaffe
 
 http://icedtea.classpath.org/wiki/MIPSPort
 
+
+https://github.com/AllBinary/phoneme-components-cdc
+http://wolfpaulus.com/jounal/embedded/fonera3/
